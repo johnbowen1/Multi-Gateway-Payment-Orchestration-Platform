@@ -46,7 +46,6 @@
   { user: principal }
   { balance: uint }
 )
-
 ;; Gateway Performance Metrics
 (define-map gateway-metrics
   { gateway-id: uint, day: uint }
