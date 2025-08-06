@@ -94,7 +94,6 @@
 )
 
 ;; Helper Functions
-
 ;; Increment timestamp counter
 (define-private (increment-timestamp)
   (let ((current-time (var-get current-timestamp)))
