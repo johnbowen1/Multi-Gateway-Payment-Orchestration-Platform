@@ -206,7 +206,6 @@
     (var-set total-transactions tx-id)
     
     (ok tx-id))))
-
 ;; Process payment with specific gateway
 (define-public (process-payment-with-gateway (recipient principal) (amount uint) (gateway-id uint))
   (let (
