@@ -172,7 +172,6 @@
     (map-set user-balances
       { user: tx-sender }
       { balance: (- sender-balance total-required) })
-    
     ;; Update recipient balance
     (let ((recipient-balance (default-to u0 (get balance (map-get? user-balances { user: recipient })))))
       (map-set user-balances
