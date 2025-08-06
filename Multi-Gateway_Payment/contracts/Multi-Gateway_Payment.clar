@@ -202,7 +202,6 @@
         total-volume: (+ (get total-volume gateway) amount),
         total-transactions: (+ (get total-transactions gateway) u1)
       })
-    
     ;; Update total transactions counter
     (var-set total-transactions tx-id)
     
