@@ -151,7 +151,6 @@
     { balance: (+ current-balance amount) })
   (ok amount))
 )
-
 ;; Process payment with automatic gateway selection
 (define-public (process-payment (recipient principal) (amount uint))
   (let (
