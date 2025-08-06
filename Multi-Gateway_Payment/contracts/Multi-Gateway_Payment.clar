@@ -56,7 +56,6 @@
     avg-response-time: uint
   }
 )
-
 ;; Initialize default gateways
 (map-set payment-gateways
   { gateway-id: u1 }
