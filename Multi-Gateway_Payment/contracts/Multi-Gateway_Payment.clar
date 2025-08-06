@@ -129,7 +129,6 @@
         u2
         u3))))
 )
-
 ;; Calculate total fee including gateway and platform fees
 (define-read-only (calculate-total-fee (amount uint) (gateway-id uint))
   (let (
